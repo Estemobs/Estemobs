@@ -1,4 +1,4 @@
-name: Vérifier les widgets du README
+name: Check the README widgets
 
 on:
   schedule:
@@ -17,11 +17,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Tester les URLs des widgets
+      - name: Test the widget URLs
         id: check
         run: |
           failed_file=$(mktemp)
-          # Utilisation d'une process substitution pour éviter le sous-shell
+          # Process substitution, to avoid a subshell
           while read -r u; do
             code=$(curl -sL -o /dev/null -w "%{http_code}" --max-time 20 "$u")
             echo "HTTP $code — $u"
@@ -40,23 +40,23 @@ jobs:
             } >> "$GITHUB_OUTPUT"
           else
             echo "failed=false" >> "$GITHUB_OUTPUT"
-            echo "Tous les widgets répondent."
+            echo "All widgets respond."
           fi
           rm -f "$failed_file"
 
-      - name: Créer une issue si un widget est cassé
+      - name: Open an issue if a widget is broken
         if: steps.check.outputs.failed == 'true'
         run: |
           gh label create widget-check \
             --color d73a4a \
-            --description "Widget du README en panne" \
+            --description "README widget down" \
             --force >/dev/null 2>&1 || true
           if gh issue list --repo "$GITHUB_REPOSITORY" --state open --label widget-check | grep -q .; then
-            echo "Une issue de panne existe déjà, on ne spamme pas."
+            echo "An issue is already open, not opening another one."
           else
             gh issue create --repo "$GITHUB_REPOSITORY" \
-              --title "⚠️ Un widget du README est en panne" \
-              --body "Ces URLs référencent des widgets qui ne répondent plus (HTTP ni 2xx ni 3xx) :${{ steps.check.outputs.failing-urls }}" \
+              --title "⚠️ A README widget is down" \
+              --body "These URLs point to widgets that no longer respond (HTTP neither 2xx nor 3xx):${{ steps.check.outputs.failing-urls }}" \
               --label widget-check
           fi
         env:
