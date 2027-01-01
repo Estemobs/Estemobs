@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="232" viewBox="0 0 495 232" role="img" aria-label="Most used languages: Go 51.3%, Python 23.7%, HTML 10.8%, JavaScript 8.3%, Rust 1.6%, Shell 1.5%, Other 2.8%">
+  <style>
+    text { font-family: -apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    .title { font-size: 16px; font-weight: 600; fill: #e6edf3; }
+    .value { font-size: 22px; font-weight: 600; fill: #e6edf3; }
+    .name { font-size: 13px; fill: #e6edf3; }
+    .label { font-size: 12px; fill: #9198a1; }
+  </style>
+  <rect x="0.5" y="0.5" width="494" height="231" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="34" class="title">Most used languages</text>
+  <text x="24" y="64" class="name">Go</text>
+  <path d="M124 54h296.0a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-296.0z" fill="#338ced"/>
+  <text x="471" y="64" class="label" text-anchor="end">51.3%</text>
+  <text x="24" y="88" class="name">Python</text>
+  <path d="M124 78h134.8a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-134.8z" fill="#338ced"/>
+  <text x="471" y="88" class="label" text-anchor="end">23.7%</text>
+  <text x="24" y="112" class="name">HTML</text>
+  <path d="M124 102h59.3a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-59.3z" fill="#338ced"/>
+  <text x="471" y="112" class="label" text-anchor="end">10.8%</text>
+  <text x="24" y="136" class="name">JavaScript</text>
+  <path d="M124 126h44.5a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-44.5z" fill="#338ced"/>
+  <text x="471" y="136" class="label" text-anchor="end">8.3%</text>
+  <text x="24" y="160" class="name">Rust</text>
+  <path d="M124 150h5.5a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-5.5z" fill="#338ced"/>
+  <text x="471" y="160" class="label" text-anchor="end">1.6%</text>
+  <text x="24" y="184" class="name">Shell</text>
+  <path d="M124 174h4.8a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-4.8z" fill="#338ced"/>
+  <text x="471" y="184" class="label" text-anchor="end">1.5%</text>
+  <text x="24" y="208" class="name">Other</text>
+  <path d="M124 198h12.2a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-12.2z" fill="#6e7681"/>
+  <text x="471" y="208" class="label" text-anchor="end">2.8%</text>
+</svg>

@@ -27,7 +27,7 @@
 ### 📊 Stats
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=Estemobs&show_icons=true&theme=github-dark&hide_border=true" alt="GitHub Stats" />
+  <img src="assets/stats.svg" alt="GitHub Stats" />
 </p>
 
 ---
@@ -35,7 +35,7 @@
 ### 💻 Stack
 
 <p align="center">
-  <img src="https://ghstats.dev/api/langs?username=Estemobs&theme=github-dark&layout=donut&hide_border=true" alt="Top Languages" />
+  <img src="assets/languages.svg" alt="Top Languages" />
 </p>
 
 ---
