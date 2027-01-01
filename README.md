@@ -24,18 +24,15 @@
 - ✈️ **Aviation & flight sim** — VFR pilot tools
 - 🏰 **Domaine de Casinus** — Minecraft community tools & bots
 
-### 📊 Stats
+### 📊 Stats & stack
 
 <p align="center">
-  <img src="assets/stats.svg" alt="GitHub Stats" />
+  <img src="assets/activity.svg" width="100%" alt="Contributions per week over the last 12 months" />
 </p>
 
----
-
-### 💻 Stack
-
 <p align="center">
-  <img src="assets/languages.svg" alt="Top Languages" />
+  <img src="assets/stats.svg" width="49.5%" alt="GitHub stats" />
+  <img src="assets/languages.svg" width="49.5%" alt="Most used languages" />
 </p>
 
 ---

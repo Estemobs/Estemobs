@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="268" viewBox="0 0 846 268" role="img" aria-label="Activity: contributions 1,359, active days 92, longest streak 10 days, best day 152">
+  <style>
+    text { font-family: -apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    .title { font-size: 16px; font-weight: 600; fill: #e6edf3; }
+    .value { font-size: 20px; font-weight: 600; fill: #e6edf3; }
+    .number { font-size: 13px; font-weight: 600; fill: #e6edf3; }
+    .tick { font-size: 11px; fill: #9198a1; }
+    .name { font-size: 13px; fill: #e6edf3; }
+    .label { font-size: 12px; fill: #9198a1; }
+  </style>
+  <rect x="0.5" y="0.5" width="845" height="267" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="34" class="title">Activity</text>
+  <text x="24" y="66" class="value">1,359</text>
+  <text x="24" y="84" class="label">Contributions</text>
+  <text x="174" y="66" class="value">92</text>
+  <text x="174" y="84" class="label">Active days</text>
+  <text x="324" y="66" class="value">10 days</text>
+  <text x="324" y="84" class="label">Longest streak</text>
+  <text x="474" y="66" class="value">152</text>
+  <text x="474" y="84" class="label">Best day</text>
+  <path d="M52 232.0H822" stroke="#30363d"/>
+  <text x="44" y="236.0" class="tick" text-anchor="end">0</text>
+  <path d="M52 192.0H822" stroke="#21262d"/>
+  <text x="44" y="196.0" class="tick" text-anchor="end">100</text>
+  <path d="M52 152.0H822" stroke="#21262d"/>
+  <text x="44" y="156.0" class="tick" text-anchor="end">200</text>
+  <path d="M52 112.0H822" stroke="#21262d"/>
+  <text x="44" y="116.0" class="tick" text-anchor="end">300</text>
+  <text x="127.5" y="250" class="tick" text-anchor="middle">Feb</text>
+  <text x="187.9" y="250" class="tick" text-anchor="middle">Mar</text>
+  <text x="248.3" y="250" class="tick" text-anchor="middle">Apr</text>
+  <text x="308.7" y="250" class="tick" text-anchor="middle">May</text>
+  <text x="384.2" y="250" class="tick" text-anchor="middle">Jun</text>
+  <text x="444.5" y="250" class="tick" text-anchor="middle">Jul</text>
+  <text x="504.9" y="250" class="tick" text-anchor="middle">Aug</text>
+  <text x="580.4" y="250" class="tick" text-anchor="middle">Sep</text>
+  <text x="640.8" y="250" class="tick" text-anchor="middle">Oct</text>
+  <text x="716.3" y="250" class="tick" text-anchor="middle">Nov</text>
+  <text x="776.7" y="250" class="tick" text-anchor="middle">Dec</text>
+  <defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#338ced" stop-opacity="0.35"/><stop offset="1" stop-color="#338ced" stop-opacity="0.02"/></linearGradient></defs>
+  <path d="M52.0 232.0L67.1 232.0L82.2 232.0L97.3 232.0L112.4 232.0L127.5 232.0L142.6 232.0L157.7 232.0L172.8 232.0L187.9 232.0L203.0 232.0L218.1 232.0L233.2 176.4L248.3 231.6L263.4 232.0L278.5 229.2L293.6 232.0L308.7 232.0L323.8 232.0L338.9 232.0L354.0 225.2L369.1 232.0L384.2 232.0L399.3 232.0L414.4 232.0L429.5 175.2L444.5 220.8L459.6 228.8L474.7 166.4L489.8 203.6L504.9 195.2L520.0 224.4L535.1 229.6L550.2 231.6L565.3 219.2L580.4 232.0L595.5 232.0L610.6 232.0L625.7 230.4L640.8 212.8L655.9 215.6L671.0 208.8L686.1 230.4L701.2 225.6L716.3 210.4L731.4 228.8L746.5 224.0L761.6 219.2L776.7 221.6L791.8 223.2L806.9 227.6L822.0 116.8L822 232L52 232Z" fill="url(#fill)"/>
+  <path d="M52.0 232.0L67.1 232.0L82.2 232.0L97.3 232.0L112.4 232.0L127.5 232.0L142.6 232.0L157.7 232.0L172.8 232.0L187.9 232.0L203.0 232.0L218.1 232.0L233.2 176.4L248.3 231.6L263.4 232.0L278.5 229.2L293.6 232.0L308.7 232.0L323.8 232.0L338.9 232.0L354.0 225.2L369.1 232.0L384.2 232.0L399.3 232.0L414.4 232.0L429.5 175.2L444.5 220.8L459.6 228.8L474.7 166.4L489.8 203.6L504.9 195.2L520.0 224.4L535.1 229.6L550.2 231.6L565.3 219.2L580.4 232.0L595.5 232.0L610.6 232.0L625.7 230.4L640.8 212.8L655.9 215.6L671.0 208.8L686.1 230.4L701.2 225.6L716.3 210.4L731.4 228.8L746.5 224.0L761.6 219.2L776.7 221.6L791.8 223.2L806.9 227.6L822.0 116.8" fill="none" stroke="#338ced" stroke-width="1.75" stroke-linejoin="round"/>
+  <text x="822" y="34" class="label" text-anchor="end">per week, last 12 months</text>
+</svg>

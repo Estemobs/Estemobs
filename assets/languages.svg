@@ -1,32 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="232" viewBox="0 0 495 232" role="img" aria-label="Most used languages: Go 51.3%, Python 23.7%, HTML 10.8%, JavaScript 8.3%, Rust 1.6%, Shell 1.5%, Other 2.8%">
+<svg xmlns="http://www.w3.org/2000/svg" width="415" height="216" viewBox="0 0 415 216" role="img" aria-label="Most used languages: Go 51.2%, Python 23.8%, HTML 10.8%, JavaScript 8.3%, Rust 1.6%, Shell 1.5%, Other 2.8%">
   <style>
     text { font-family: -apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
     .title { font-size: 16px; font-weight: 600; fill: #e6edf3; }
-    .value { font-size: 22px; font-weight: 600; fill: #e6edf3; }
+    .value { font-size: 20px; font-weight: 600; fill: #e6edf3; }
+    .number { font-size: 13px; font-weight: 600; fill: #e6edf3; }
+    .tick { font-size: 11px; fill: #9198a1; }
     .name { font-size: 13px; fill: #e6edf3; }
     .label { font-size: 12px; fill: #9198a1; }
   </style>
-  <rect x="0.5" y="0.5" width="494" height="231" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="414" height="215" rx="6" fill="#0d1117" stroke="#30363d"/>
   <text x="24" y="34" class="title">Most used languages</text>
-  <text x="24" y="64" class="name">Go</text>
-  <path d="M124 54h296.0a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-296.0z" fill="#338ced"/>
-  <text x="471" y="64" class="label" text-anchor="end">51.3%</text>
-  <text x="24" y="88" class="name">Python</text>
-  <path d="M124 78h134.8a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-134.8z" fill="#338ced"/>
-  <text x="471" y="88" class="label" text-anchor="end">23.7%</text>
-  <text x="24" y="112" class="name">HTML</text>
-  <path d="M124 102h59.3a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-59.3z" fill="#338ced"/>
-  <text x="471" y="112" class="label" text-anchor="end">10.8%</text>
-  <text x="24" y="136" class="name">JavaScript</text>
-  <path d="M124 126h44.5a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-44.5z" fill="#338ced"/>
-  <text x="471" y="136" class="label" text-anchor="end">8.3%</text>
-  <text x="24" y="160" class="name">Rust</text>
-  <path d="M124 150h5.5a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-5.5z" fill="#338ced"/>
-  <text x="471" y="160" class="label" text-anchor="end">1.6%</text>
-  <text x="24" y="184" class="name">Shell</text>
-  <path d="M124 174h4.8a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-4.8z" fill="#338ced"/>
-  <text x="471" y="184" class="label" text-anchor="end">1.5%</text>
-  <text x="24" y="208" class="name">Other</text>
-  <path d="M124 198h12.2a4.0 4.0 0 0 1 4.0 4.0v4.0a4.0 4.0 0 0 1 -4.0 4.0h-12.2z" fill="#6e7681"/>
-  <text x="471" y="208" class="label" text-anchor="end">2.8%</text>
+  <circle cx="104" cy="124" r="58" fill="none" stroke="#338ced" stroke-width="13" stroke-dasharray="184.66 364.42" stroke-dashoffset="-0.00" transform="rotate(-90 104 124)"/>
+  <rect x="206" y="55" width="10" height="10" rx="2" fill="#338ced"/>
+  <text x="224" y="65" class="name">Go</text>
+  <text x="391" y="65" class="label" text-anchor="end">51.2%</text>
+  <circle cx="104" cy="124" r="58" fill="none" stroke="#e76624" stroke-width="13" stroke-dasharray="84.74 364.42" stroke-dashoffset="-186.66" transform="rotate(-90 104 124)"/>
+  <rect x="206" y="77" width="10" height="10" rx="2" fill="#e76624"/>
+  <text x="224" y="87" class="name">Python</text>
+  <text x="391" y="87" class="label" text-anchor="end">23.8%</text>
+  <circle cx="104" cy="124" r="58" fill="none" stroke="#00a888" stroke-width="13" stroke-dasharray="37.40 364.42" stroke-dashoffset="-273.40" transform="rotate(-90 104 124)"/>
+  <rect x="206" y="99" width="10" height="10" rx="2" fill="#00a888"/>
+  <text x="224" y="109" class="name">HTML</text>
+  <text x="391" y="109" class="label" text-anchor="end">10.8%</text>
+  <circle cx="104" cy="124" r="58" fill="none" stroke="#d28e05" stroke-width="13" stroke-dasharray="28.18 364.42" stroke-dashoffset="-312.80" transform="rotate(-90 104 124)"/>
+  <rect x="206" y="121" width="10" height="10" rx="2" fill="#d28e05"/>
+  <text x="224" y="131" class="name">JavaScript</text>
+  <text x="391" y="131" class="label" text-anchor="end">8.3%</text>
+  <circle cx="104" cy="124" r="58" fill="none" stroke="#e24d8b" stroke-width="13" stroke-dasharray="3.93 364.42" stroke-dashoffset="-342.98" transform="rotate(-90 104 124)"/>
+  <rect x="206" y="143" width="10" height="10" rx="2" fill="#e24d8b"/>
+  <text x="224" y="153" class="name">Rust</text>
+  <text x="391" y="153" class="label" text-anchor="end">1.6%</text>
+  <circle cx="104" cy="124" r="58" fill="none" stroke="#0aac23" stroke-width="13" stroke-dasharray="3.46 364.42" stroke-dashoffset="-348.91" transform="rotate(-90 104 124)"/>
+  <rect x="206" y="165" width="10" height="10" rx="2" fill="#0aac23"/>
+  <text x="224" y="175" class="name">Shell</text>
+  <text x="391" y="175" class="label" text-anchor="end">1.5%</text>
+  <circle cx="104" cy="124" r="58" fill="none" stroke="#6e7681" stroke-width="13" stroke-dasharray="8.05 364.42" stroke-dashoffset="-354.37" transform="rotate(-90 104 124)"/>
+  <rect x="206" y="187" width="10" height="10" rx="2" fill="#6e7681"/>
+  <text x="224" y="197" class="name">Other</text>
+  <text x="391" y="197" class="label" text-anchor="end">2.8%</text>
+  <text x="104" y="127" class="value" text-anchor="middle">51%</text>
+  <text x="104" y="144" class="label" text-anchor="middle">Go</text>
 </svg>
